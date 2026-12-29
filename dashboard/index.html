@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Autism Monitoring System Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Autism Monitoring System - Real-Time Dashboard</h1>
+    
+    <div class="metrics-grid">
+        <div class="card"><h3>Heart Rate</h3><p id="hr">-- BPM</p></div>
+        <div class="card"><h3>Temperature</h3><p id="temp">-- °C</p></div>
+        <div class="card"><h3>SpO2</h3><p id="spo2">-- %</p></div>
+        <div class="card"><h3>Stress Level</h3><p id="stress">--</p></div>
+        <div class="card"><h3>Movement</h3><p id="movement">--</p></div>
+        <div class="card emergency-card"><h3>Emergency Status</h3><p id="emergency">--</p></div>
+    </div>
+
+    <div class="charts-container">
+        <div class="chart-box"><canvas id="hrChart"></canvas></div>
+        <div class="chart-box"><canvas id="tempChart"></canvas></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
